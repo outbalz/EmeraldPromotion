@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using Cysharp.Threading.Tasks;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
@@ -118,6 +119,5 @@ public class CWeaponController : MonoBehaviour
         CArrowController arrow = _arrowFactory.CreateArrow(_pivotTransform.position, _pivotTransform.rotation);
         _isBowDrawn = false;
     }
-
 
 }
